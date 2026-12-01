@@ -2,7 +2,6 @@
 # SPDX-License-Identifier: MIT
 fa21381862065dcbff382d319d601f37 block-merge-eol.yml
 df9c3ffbea41138d5e80b1a68b14087d block-merge-freeze.yml
-dc9e7108a089533c9190ffdd31ff1aac command-compile.yml
 8793a89e00f8b56749af24bd0cf1e53c dependabot-approve-merge.yml
 0ff0efd6f3f30dba409986cfa0855be3 fixup.yml
 82e70109fb7f75f7675daa08d4fcfb6f lint-eslint.yml
@@ -19,5 +18,4 @@ c9388deea36b4b96bbf5d1b599972299 npm-audit-fix.yml
 58d55b805a7e91980b16749623677f69 psalm.yml
 221cebeb13a95c8091aa717a63990be8 reuse.yml
 9cd7a228b701fc50652806ab1e62c68c sync-workflow-templates.yml
-cf8e272546cabbbd1e8c189f3681cfb0 npm-build.yml
 8545e396530d512dcf70ff302f6a7694 update-stable-titles.yml
