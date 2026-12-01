@@ -97,16 +97,16 @@ This file is generated from multiple sources. Included packages:
 	- version: 6.0.7
 	- license: MIT
 - @vue/reactivity
-	- version: 3.5.44
+	- version: 3.5.45
 	- license: MIT
 - @vue/runtime-core
-	- version: 3.5.44
+	- version: 3.5.45
 	- license: MIT
 - @vue/runtime-dom
-	- version: 3.5.44
+	- version: 3.5.45
 	- license: MIT
 - @vue/shared
-	- version: 3.5.44
+	- version: 3.5.45
 	- license: MIT
 - @vuepic/vue-datepicker
 	- version: 11.0.3
@@ -349,7 +349,7 @@ This file is generated from multiple sources. Included packages:
 	- version: 4.0.3
 	- license: MIT
 - vite
-	- version: 7.3.7
+	- version: 7.3.8
 	- license: MIT
 - vite-plugin-node-polyfills
 	- version: 0.28.0
