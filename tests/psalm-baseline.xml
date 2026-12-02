@@ -1,2 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<files psalm-version="6.16.1@f1f5de594dc76faf8784e02d3dc4716c91c6f6ac"/>
+<files psalm-version="7.10.0@2d8a48d1611508108eaa653ef599010da65eff3f">
+  <file src="lib/Migration/Version100Date20190217131943.php">
+    <UndefinedDocblockClass>
+      <code><![CDATA[$schema->createTable('privacy_admins')]]></code>
+      <code><![CDATA[$table]]></code>
+      <code><![CDATA[$table]]></code>
+      <code><![CDATA[$table]]></code>
+    </UndefinedDocblockClass>
+  </file>
+</files>
