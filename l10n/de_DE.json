@@ -9,7 +9,7 @@
     "The following accounts are designated administrators and may potentially have access to your data through system storage or backups. However, they do not have easy access to your data via the web interface or client applications." : "Die folgenden Konten sind als Administrationskonten ausgewiesen und haben möglicherweise Zugriff auf Ihre Daten über Systemspeicher oder Backups. Über die Weboberfläche oder Clientanwendungen haben sie jedoch keinen einfachen Zugriff auf Ihre Daten.",
     "Loading administrators …" : "Administration wird geladen …",
     "Remove external {propertyName} admin" : "Externe {propertyName}-Administration entfernen",
-    "Add external admin" : "Einen externen Administrator hinzufügen",
+    "Add external admin" : "Ein externes Administrationsmitglied hinzufügen",
     "Cancel" : "Abbrechen",
     "Add" : "Hinzufügen",
     "Name of external admin" : "Name des externen Administrators",
