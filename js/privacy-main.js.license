@@ -29,6 +29,7 @@ SPDX-FileCopyrightText: Dr.-Ing. Mario Heiderich, Cure53 <mario@cure53.de> (http
 SPDX-FileCopyrightText: David Clark
 SPDX-FileCopyrightText: Christoph Wurst
 SPDX-FileCopyrightText: Anthony Fu <https://github.com/antfu>
+SPDX-FileCopyrightText: Anthony Fu <anthonyfu117@hotmail.com>
 SPDX-FileCopyrightText: @nextcloud/dialogs developers
 
 
@@ -140,6 +141,9 @@ This file is generated from multiple sources. Included packages:
 	- license: MIT
 - unist-util-visit-parents
 	- version: 6.0.2
+	- license: MIT
+- vue-demi
+	- version: 0.14.10
 	- license: MIT
 - vue-material-design-icons
 	- version: 5.4.0
