@@ -40,7 +40,7 @@
     "An admin has not selected the location of the server yet." : "De beheerder heeft nog geen locatie van de server opgegeven.",
     "Change data location" : "Gegevenslocatie wijzigen",
     "Region" : "Regio",
-    "Please select a region" : "Regio kiezen",
+    "Please select a region" : "Regio selecteren",
     "{bold}Control{/bold} over user data access" : "{bold}Controle{/bold} over toegang tot gebruikersgegevens",
     "{bold}Knowledge{/bold} of how the data is stored" : "{bold}Kennis{/bold} over hoe de gegevens worden opgeslagen",
     "{bold}Freedom{/bold} to choose a platform" : "{bold}Vrijheid{/bold} om een platform te kiezen",
