@@ -243,7 +243,7 @@ OC.L10N.register(
     "Russia" : "俄羅斯",
     "Rwanda" : "盧安達",
     "Saudi Arabia" : "沙烏地阿拉伯",
-    "Solomon Islands" : " 索羅門群島",
+    "Solomon Islands" : "索羅門群島",
     "Seychelles" : "塞席爾",
     "Sudan" : "蘇丹",
     "Sweden" : "瑞典",
