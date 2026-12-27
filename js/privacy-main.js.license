@@ -86,7 +86,7 @@ This file is generated from multiple sources. Included packages:
 	- version: 11.1.0
 	- license: MIT
 - axios
-	- version: 1.21.0
+	- version: 1.23.0
 	- license: MIT
 - charenc
 	- version: 0.0.2
