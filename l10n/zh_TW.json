@@ -6,7 +6,7 @@
     "Error adding new administrator." : "新增管理員時發生錯誤。",
     "Error deleting new administrator." : "刪除新管理員時發生錯誤。",
     "Administrators" : "管理員",
-    "The following accounts are designated administrators and may potentially have access to your data through system storage or backups. However, they do not have easy access to your data via the web interface or client applications." : "下列帳號是指定的管理員，可能透過系統儲存空間或備份存取您的資料。但是，他們無法透過網頁介面或客戶端應用程式輕鬆存取您的資料。",
+    "The following accounts are designated administrators and may potentially have access to your data through system storage or backups. However, they do not have easy access to your data via the web interface or client applications." : "下列帳號是指定的管理員，可能透過系統儲存空間或備份存取您的資料。但是，他們無法透過網頁介面或用戶端應用程式輕鬆存取您的資料。",
     "Loading administrators …" : "正在載入管理員……",
     "Remove external {propertyName} admin" : "移除外部 {propertyName} 管理員",
     "Add external admin" : "新增外部管理員",
