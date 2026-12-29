@@ -285,7 +285,7 @@ OC.L10N.register(
     "United States" : "USA",
     "Uruguay" : "Uruguay",
     "Uzbekistan" : "Uzbekistan",
-    "Holy See" : "Vatikanstaten",
+    "Holy See" : "Heliga stolen",
     "Saint Vincent and the Grenadines" : "S:t Vincent och Grenadinerna",
     "Venezuela" : "Venezuela",
     "Virgin Islands (British)" : "Brittiska Jungfruöarna",
